@@ -21,4 +21,17 @@ UPDATE STUDENT
 SET AGE=18
 WHERE STUD_ID=2;
 RENAME TABLE STUDENT TO STUDENT_DETAILS;
+delete from student_details
+where stud_id=1;
+alter table student_details
+drop column email;
+insert into student_details
+values(1,"Nandhini",18);
+insert into student_details
+values(3,"Selvakarshan",18);
+select *from student_details
+order by age;
+Update student_details
+set age=20
+where stud_id=1;
 SELECT * FROM STUDENT_DETAILS
